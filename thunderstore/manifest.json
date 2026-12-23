@@ -1,0 +1,11 @@
+{
+  "name": "SJG_ServerConnect",
+  "version_number": "2.0.0",
+  "website_url": "https://github.com/gfisher1/soviet-jump-game-server-connect",
+  "description": "Connects Soviet Jump Game to a self-hosted server: server browser, matchmaking, direct connect and heartbeat.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "gfisher-SJG_API-1.0.0",
+    "gfisher-SJG_AuthBypass-2.0.0"
+  ]
+}
