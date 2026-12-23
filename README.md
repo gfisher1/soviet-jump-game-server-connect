@@ -52,4 +52,5 @@ MATCHMAKING.
 
 ## License
 
-MIT. Reverse-engineered for interoperability and preservation, using a legally purchased copy. No game assets included.
+MIT. Reverse-engineered for interoperability and preservation, using a legally
+purchased copy. No game assets included.
